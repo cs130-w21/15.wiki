@@ -1,6 +1,6 @@
 * Installation help
-** Windows
-** MacOS
+    * Windows
+    * MacOS
 
 * Launch help
 

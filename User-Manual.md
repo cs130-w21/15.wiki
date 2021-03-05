@@ -16,38 +16,56 @@ attention from your audience. This can be a good tool to help with composing you
 
 * **Installation help**
     * Windows
+    [code & screenshots here]
     * MacOS
+    [code & screenshots here]
 
 ***
 
 * **Launch help**
 
+[code & screenshots here]
+
 ***
 
 * **Register**
+
+[code & screenshots here]
 
 ***
 
 * **Personal page**
 
+[code & screenshots here]
+
 ***
 
 * **Post a blog**
+
+[code & screenshots here]
 
 ***
 
 * **View a blog**
 
+[code & screenshots here]
+
 ***
 
 * **View the user behavior analytics report**
+
+[code & screenshots here]
 
 ***
 
 * **View the word cloud**
 
+[code & screenshots here]
+
 ***
 
 * **Search for interest**
+
+[code & screenshots here]
 
 ***

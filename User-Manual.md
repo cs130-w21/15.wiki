@@ -19,8 +19,8 @@ attention from your audience. This can be a good tool to help with composing you
     * Windows
     [code & screenshots here]
     * MacOS
-    $ git clone https://github.com/cs130-w21/15.git
-    $ pip install virtualenv
+    $ git clone https://github.com/cs130-w21/15.git  
+    $ pip install virtualenv  
 
 ***
 

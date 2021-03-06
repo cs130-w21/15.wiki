@@ -26,22 +26,22 @@ attention from your audience. This can be a good tool to help with composing you
 
 * **Launch help**
 
-[code & screenshots here]
+    * Windows
+    [code & screenshots here]
+    * MacOS  
+    $ virtualenv 15  
+    $ source 15/bin/activate  
+    $ cd 15  
+    $ pip3 install -r requirements.txt  
+    $ python3 manage.py makemigrations  
+    $ python3 manage.py migrate  
+    $ python3 manage.py createsuperuser    
+    $ python3 manage.py runserver  
 
 ***
 
 * **Register**
-    * Windows
     [code & screenshots here]
-    * MacOS
-    $ virtualenv 15
-    $ source 15/bin/activate
-    $ cd 15
-    $ pip3 install -r requirements.txt
-    $ python3 manage.py makemigrations
-    $ python3 manage.py migrate
-    $ python3 manage.py createsuperuser  
-    $ python3 manage.py runserver 
 
 ***
 

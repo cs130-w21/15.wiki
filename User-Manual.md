@@ -15,10 +15,12 @@ attention from your audience. This can be a good tool to help with composing you
 ***
 
 * **Installation help**
+    Before you start, make sure to download [Python](https://www.python.org/downloads/)
     * Windows
     [code & screenshots here]
     * MacOS
-    [code & screenshots here]
+    $ git clone https://github.com/cs130-w21/15.git
+    $ pip install virtualenv
 
 ***
 
@@ -29,8 +31,17 @@ attention from your audience. This can be a good tool to help with composing you
 ***
 
 * **Register**
-
-[code & screenshots here]
+    * Windows
+    [code & screenshots here]
+    * MacOS
+    $ virtualenv 15
+    $ source 15/bin/activate
+    $ cd 15
+    $ pip3 install -r requirements.txt
+    $ python3 manage.py makemigrations
+    $ python3 manage.py migrate
+    $ python3 manage.py createsuperuser  
+    $ python3 manage.py runserver 
 
 ***
 

@@ -16,7 +16,7 @@ attention from your audience. This can be a good tool to help with composing you
 
 * **Installation help**  
     Before you start, make sure to download [Python](https://www.python.org/downloads/)
-    * Windows
+    * Windows  
     [code & screenshots here]
     * MacOS  
     $ git clone https://github.com/cs130-w21/15.git  
@@ -26,8 +26,8 @@ attention from your audience. This can be a good tool to help with composing you
 
 * **Launch help**
 
-    * Windows
-    [code & screenshots here]
+    * Windows  
+    [code & screenshots here]  
     * MacOS  
     $ virtualenv 15  
     $ source 15/bin/activate  
@@ -40,7 +40,7 @@ attention from your audience. This can be a good tool to help with composing you
 
 ***
 
-* **Register**
+* **Register**  
     [code & screenshots here]
 
 ***

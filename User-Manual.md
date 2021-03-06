@@ -14,11 +14,11 @@ attention from your audience. This can be a good tool to help with composing you
 
 ***
 
-* **Installation help**
+* **Installation help**  
     Before you start, make sure to download [Python](https://www.python.org/downloads/)
     * Windows
     [code & screenshots here]
-    * MacOS
+    * MacOS  
     $ git clone https://github.com/cs130-w21/15.git  
     $ pip install virtualenv  
 

@@ -34,7 +34,6 @@ attention from your audience. This can be a good tool to help with composing you
     $ cd 15 
     $ pip3 install spacy==2.3.5    
     $ pip3 install https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-2.3.0/en_core_web_sm-2.3.0.tar.gz 
-
     $ pip3 install -r requirements.txt
     $ python3 manage.py makemigrations
     $ python3 manage.py migrate

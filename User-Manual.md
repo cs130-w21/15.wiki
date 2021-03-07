@@ -93,13 +93,6 @@ attention from your audience. This can be a good tool to help with composing you
 
 ***
 
-
-* **Personal page**
-
-    Aside from viewing blogs
-
-***
-
 * **View the user behavior analytics report**
 
 [code & screenshots here]
@@ -115,5 +108,11 @@ attention from your audience. This can be a good tool to help with composing you
 * **Search for interest**
 
 [code & screenshots here]
+
+***
+
+* **Personal page**
+
+    Aside from viewing blogs
 
 ***

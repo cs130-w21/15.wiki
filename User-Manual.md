@@ -101,7 +101,8 @@ attention from your audience. This can be a good tool to help with composing you
     Since this is a heat map, red hexagons mean that readers spent relatively more time on these positions, and blue ones mean that readers spent relatively less time on these positions.<br/>
     In the example post "Daenerys Targaryen", after clicking the button you should see something like the following:
     ![heatmap](https://github.com/cs130-w21/15/blob/master/wiki_pic/7_heat_map.png)
-    Notice that the heat map generated for this post when you click the button could be different due to other readers reading this post after this user manual is completed.
+    Notice that the heat map generated for this post when you click the button **GENERATE HEAT MAP** could be different due to other readers reading this post after this user manual is completed.<br/>
+    To return to the normal view of the blog without the heat map, just click on the button **GENERATE HEAT MAP** again.<br/>
     
 
 ***

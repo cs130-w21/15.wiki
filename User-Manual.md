@@ -139,3 +139,5 @@ attention from your audience. This can be a good tool to help with composing you
     ![profile_2](https://github.com/cs130-w21/15/blob/master/wiki_pic/10_profile_2.png)
 
 ***
+
+Congratulations on finishing the user manual! Have fun exploring our blog platform Blogalytics!

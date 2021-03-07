@@ -44,6 +44,7 @@ attention from your audience. This can be a good tool to help with composing you
     Then, in your browser, enter localhost:8000<br/>
     You should be able to see a page like the following:<br/>
     ![View_after_lauching](https://github.com/cs130-w21/15/blob/master/wiki_pic/1_Lauch_view.png)
+    Whenever you want to go back to this main home page, click the **HOME** button at the top of the page.
 
 
 

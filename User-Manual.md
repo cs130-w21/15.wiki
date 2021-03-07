@@ -50,25 +50,47 @@ attention from your audience. This can be a good tool to help with composing you
 ***
 
 * **Register**  
-    [code & screenshots here]
+    To register as a new user, click the **REGISTER** button at the top-right corner, scroll down,
+    and you should be able to see a page like the following:<br/>
+    ![Register_form](https://github.com/cs130-w21/15/blob/master/wiki_pic/1_Register_form.png)<br/>
+    After successfully filling up the form, you will be directly direct to the login page.
 
 ***
 
-* **Personal page**
+* **Login**
 
-[code & screenshots here]
+    To better utilize Blogalytics, please kindly log in through the login page.<br/>
+    You can click on the **LOGIN** button at the top-right corner of the main home page of Blogalytics.<br/>
+    Simply try enter your username and password.<br/>
+    The Login page has the form like the following:<br/>
+    ![login](https://github.com/cs130-w21/15/blob/master/wiki_pic/3_Login.png)<br/>
+    After logged in, you also have the option to log out.<br/>
+    Click on the **LOGOUT** button at the top-right corner of the page.<br/>
+    The home page you see after logged in should be looking like this:<br/>
+    ![logout](https://github.com/cs130-w21/15/blob/master/wiki_pic/4_Logout.png)
 
 ***
 
 * **Post a blog**
 
-[code & screenshots here]
+    On the home page after you logged in, click on the button **NEW POST** to post a blog.<br/>
+    You would be direct to a page that looks like the following:<br/>
+    ![post_blog](https://github.com/cs130-w21/15/blob/master/wiki_pic/5_post_blog.png)
+    Simply just type in your post here and click the **POST** button!<br/>
+    And you will be directed to the page of the blog you just posted.
 
 ***
 
 * **View a blog**
 
 [code & screenshots here]
+
+***
+
+
+* **Personal page**
+
+    Aside from viewing blogs
 
 ***
 

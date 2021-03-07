@@ -109,18 +109,33 @@ attention from your audience. This can be a good tool to help with composing you
 
 * **View the word cloud**
 
-[code & screenshots here]
+    Blogalytics supports two different ways to view the word cloud for a certain post:<br/>
+    1. The first one is viewing the word cloud from the home page/ search result page.<br/>
+       You can view the word cloud for a certain post by clicking the button **SHOW WORD CLOUD** that is displayed under the excerpt of each post, and then a small image of the word cloud will be displayed. You can click on the button **HIDE WORD CLOUD** to choose to hide the word cloud. For the example post "Daenerys Targaryen", you should be able to see this:
+       ![word_cloud](https://github.com/cs130-w21/15/blob/master/wiki_pic/8_word_cloud.png)
+    2. The second one is viewing the word cloud from the blog page.<br/>
+       You can view the word cloud for a certain post by clicking the button **SEE WORD CLOUD** that is displayed under the entire of each post on the page of the blog, and then you will be directed to the image of the word cloud. This display of the image is realtively large.
 
 ***
 
 * **Search for interest**
 
-[code & screenshots here]
+     To search for blogs that correspond to your interest, click on the magnifier button at the top left corner of the home page.<br/>
+     You should see that you can type in the keyword you want in the space that popped up:<br/>
+     ![search](https://github.com/cs130-w21/15/blob/master/wiki_pic/9_search.png)
+     After inputting the keyword, hit "ENTER" on the keyboard to view the result of the search.<br/>
+     It should only display the blogs that contain the keyword.
 
 ***
 
 * **Personal page**
 
-    Aside from viewing blogs
+    Aside from viewing blogs and posting blogs, Bloglytics also provide users with the functionality of deleting the blog posted by the user. <br/>
+    By clicking the **PROFILE** button at the top, you are directed to your own personal page that only displays the blog posted by you.<br/> 
+    You can then manage the blog from this page. <br/>
+    By clicking on the title of a blog, you will be directed to the blog page in which you can view the word cloud and heat map.<br/>
+    An example of the personal profile page looks like the following:
+    ![profile_1](https://github.com/cs130-w21/15/blob/master/wiki_pic/10_profile_1.png)
+    ![profile_2](https://github.com/cs130-w21/15/blob/master/wiki_pic/10_profile_2.png)
 
 ***

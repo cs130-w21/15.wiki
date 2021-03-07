@@ -84,7 +84,12 @@ attention from your audience. This can be a good tool to help with composing you
 
 * **View a blog**
 
-[code & screenshots here]
+    To view a certain blog, just click on the title of the blog and you will be directed to the page of the blog.<br/>
+    After you move your mouse on the title and before you click it, you can see that the title changed color from black to blue.<br/>
+    ![view_blog](https://github.com/cs130-w21/15/blob/master/wiki_pic/6_view_blog_blue.png)
+    From the above image and a click, you should be able to see the post like this:<br/>
+    ![the_blog_page](https://github.com/cs130-w21/15/blob/master/wiki_pic/6_the_page.png)
+    
 
 ***
 

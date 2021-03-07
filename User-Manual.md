@@ -19,6 +19,7 @@ attention from your audience. This can be a good tool to help with composing you
     * Windows  
     [code & screenshots here]
     * MacOS  
+    In your terminal, type:  
     $ git clone https://github.com/cs130-w21/15.git  
     $ pip install virtualenv  
 
@@ -29,6 +30,7 @@ attention from your audience. This can be a good tool to help with composing you
     * Windows  
     [code & screenshots here]  
     * MacOS  
+    In your terminal, type:  
     $ virtualenv 15  
     $ source 15/bin/activate  
     $ cd 15 
@@ -38,7 +40,12 @@ attention from your audience. This can be a good tool to help with composing you
     $ python3 manage.py makemigrations
     $ python3 manage.py migrate
     $ python3 manage.py createsuperuser  
-    $ python3 manage.py runserver
+    $ python3 manage.py runserver   
+    Then, in your browser, enter localhost:8000<br/>
+    You should be able to see a page like the following:<br/>
+    ![View_after_lauching](https://github.com/cs130-w21/15/blob/master/wiki_pic/1_Lauch_view.png)
+
+
 
 ***
 

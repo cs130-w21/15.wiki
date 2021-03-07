@@ -31,12 +31,14 @@ attention from your audience. This can be a good tool to help with composing you
     * MacOS  
     $ virtualenv 15  
     $ source 15/bin/activate  
-    $ cd 15  
-    $ pip3 install -r requirements.txt  
-    $ python3 manage.py makemigrations  
-    $ python3 manage.py migrate  
-    $ python3 manage.py createsuperuser    
-    $ python3 manage.py runserver  
+    $ cd 15 
+    $ pip3 install spacy==2.3.5    
+    $ pip3 install https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-2.3.0/en_core_web_sm-2.3.0.tar.gz
+    $ pip3 install -r requirements.txt
+    $ python3 manage.py makemigrations
+    $ python3 manage.py migrate
+    $ python3 manage.py createsuperuser  
+    $ python3 manage.py runserver
 
 ***
 

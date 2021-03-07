@@ -89,13 +89,20 @@ attention from your audience. This can be a good tool to help with composing you
     ![view_blog](https://github.com/cs130-w21/15/blob/master/wiki_pic/6_view_blog_blue.png)
     From the above image and a click, you should be able to see the post like this:<br/>
     ![the_blog_page](https://github.com/cs130-w21/15/blob/master/wiki_pic/6_the_page.png)
+    You can also give a "like" to the current post you are viewing by clicking the button **LIKE**.
     
 
 ***
 
 * **View the user behavior analytics report**
 
-[code & screenshots here]
+    Within the page of a blog, click on the button **GENERATE HEAT MAP**.<br/>
+    Then you should be able to see a colorful view which is indicating the reader behavior of this post.<br/>
+    Since this is a heat map, red hexagons mean that readers spent relatively more time on these positions, and blue ones mean that readers spent relatively less time on these positions.<br/>
+    In the example post "Daenerys Targaryen", after clicking the button you should see something like the following:
+    ![heatmap](https://github.com/cs130-w21/15/blob/master/wiki_pic/7_heat_map.png)
+    Notice that the heat map generated for this post when you click the button could be different due to other readers reading this post after this user manual is completed.
+    
 
 ***
 

@@ -36,11 +36,11 @@ attention from your audience. This can be a good tool to help with composing you
     $ cd 15 
     $ pip3 install spacy==2.3.5    
     $ pip3 install https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-2.3.0/en_core_web_sm-2.3.0.tar.gz <br/>
-    $ pip3 install -r requirements.txt
-    $ python3 manage.py makemigrations
-    $ python3 manage.py migrate
-    $ python3 manage.py createsuperuser  
-    $ python3 manage.py runserver   
+    $ pip3 install -r requirements.txt  
+    $ python3 manage.py makemigrations  
+    $ python3 manage.py migrate  
+    $ python3 manage.py createsuperuser    
+    $ python3 manage.py runserver     
     Then, in your browser, enter localhost:8000<br/>
     You should be able to see a page like the following:<br/>
     ![View_after_lauching](https://github.com/cs130-w21/15/blob/master/wiki_pic/1_Lauch_view.png)

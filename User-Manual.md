@@ -14,22 +14,17 @@ attention from your audience. This can be a good tool to help with composing you
 
 ***
 
-* **Installation help**  
-    Before you start, make sure to download [Python](https://www.python.org/downloads/)
-    * Windows  
-    [code & screenshots here]
-    * MacOS  
+* **Installation help** 
+ 
+    Before you start, make sure to download [Python](https://www.python.org/downloads/) 
     In your terminal, type:  
     $ git clone https://github.com/cs130-w21/15.git  
-    $ pip install virtualenv  
+    $ pip install virtualenv  // ignore if you have already installed virtualenv
 
 ***
 
 * **Launch help**
-
-    * Windows  
-    [code & screenshots here]  
-    * MacOS  
+  
     In your terminal, type:  
     $ virtualenv 15  
     $ source 15/bin/activate  
@@ -51,6 +46,7 @@ attention from your audience. This can be a good tool to help with composing you
 ***
 
 * **Register**  
+
     To register as a new user, click the **REGISTER** button at the top-right corner, scroll down,
     and you should be able to see a page like the following:<br/>
     ![Register_form](https://github.com/cs130-w21/15/blob/master/wiki_pic/1_Register_form.png)<br/>

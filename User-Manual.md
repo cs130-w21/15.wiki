@@ -28,7 +28,7 @@ attention from your audience. This can be a good tool to help with composing you
     In your terminal, type:  
     $ virtualenv 15  
     $ source 15/bin/activate  
-    $ cd 15 
+    $ cd 15 <br/>
     $ pip3 install spacy==2.3.5    
     $ pip3 install https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-2.3.0/en_core_web_sm-2.3.0.tar.gz <br/>
     $ pip3 install -r requirements.txt  
